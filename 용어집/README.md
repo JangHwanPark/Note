@@ -26,6 +26,21 @@
 
 <br/>
 
+## 알고리즘
+- [알고리즘(Algorithm)](./알고리즘(Algorithm)/README.md) : 문제를 풀기 위한 절차를 차례로 적은 것
+- [시간 복잡도(Time Complexity)](./시간%20복잡도(Time%20Complexity)/README.md) : 입력이 커질 때 하는 일이 얼마나 빨리 늘어나는지, 빅오 표기법
+- [동적 프로그래밍(Dynamic Programming)](./동적%20프로그래밍(Dynamic%20Programming)/README.md) : 작은 문제의 답을 저장해 두고 다시 쓰는 풀이 방법
+- [메모이제이션(Memoization)](./메모이제이션(Memoization)/README.md) : 함수의 결과를 입력별로 적어 두고 다시 꺼내 쓰는 기법
+- [해시(Hash)](./해시(Hash)/README.md) : 입력을 다지고 섞어 숫자로 바꾸고 그 숫자로 데이터를 찾는 방식
+- [충돌(Collision)](./충돌(Collision)/README.md) : 서로 다른 key가 같은 칸으로 계산되는 일
+- [비교 함수(Compare Function)](./비교%20함수(Compare%20Function)/README.md) : 정렬할 때 두 원소 중 무엇을 앞에 둘지 알려 주는 함수
+- [표준 입력(Standard Input)](./표준%20입력(Standard%20Input)/README.md) : 프로그램에 처음부터 연결된 입력 통로
+- [델타(Delta)](./델타(Delta)/README.md) : 변화량을 나타내는 그리스 문자, dx dy가 뜻하는 변화량
+- [최대공약수와 최소공배수(GCD and LCM)](./최대공약수와%20최소공배수(GCD%20and%20LCM)/README.md) : 함께 가진 약수 중 가장 큰 수와 배수 중 가장 작은 수
+- [소수(Prime Number)](./소수(Prime%20Number)/README.md) : 1과 자기 자신으로만 나누어떨어지는 수
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Algorithm(dx dy 기법, 동적 프로그래밍, 해시 등 7개 노트)
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Libraries(GSAP 6개, Jest 3개 노트)
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
