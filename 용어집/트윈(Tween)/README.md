@@ -24,5 +24,6 @@ tween은 트윈으로 쓰고 읽는다. 한 음절 단어다. tw는 "트" 다음
 - [GSAP 메서드](../../Libraries/GSAP/01_GSAP%20메서드(GSAP%20Methods)/README.md)는 `to()`, `from()`, `fromTo()` 의 차이를 다룬다
 - [애니메이션 종류](../../Libraries/GSAP/03_애니메이션%20종류(Animation%20Types)/README.md)
 - [캐러셀 슬라이드](../../Libraries/GSAP/07_캐러셀%20슬라이드(Carousel)/README.md), [프로그래스 바 애니메이션](../../Libraries/GSAP/08_프로그래스%20바%20애니메이션(Progress%20Bar%20Animation)/README.md)은 CSS `transition` 대신 트윈을 쓴다
+- [Canvas와 GSAP](../../Markup_Style/Canvas/Canvas와%20GSAP(Canvas%20and%20GSAP)/README.md)의 GSAP과 Canvas 함께 쓰기 절은 트윈이 끝나면 다시 그리기도 멈추게 하는 방법을 다룬다
 
 [용어집 목차](../README.md)

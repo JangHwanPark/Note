@@ -85,6 +85,27 @@
 
 <br/>
 
+## CSS 레이아웃
+- [그리드(Grid)](./그리드(Grid)/README.md) : 가로세로 줄로 칸을 나누고 요소를 칸에 하나씩 넣는 배치 방식
+- [정렬(Alignment)](./정렬(Alignment)/README.md) : 요소를 부모나 자기 칸 안의 어느 위치에 둘지 정하는 일
+- [스팬(Span)](./스팬(Span)/README.md) : 걸쳐 차지하는 범위, 그리드 아이템이 칸 여러 개를 차지하는 것
+
+<br/>
+
+## Canvas 애니메이션
+- [파티클(Particle)](./파티클(Particle)/README.md) : 화면에 띄우는 작은 점 하나하나, 많이 띄워 효과를 만드는 파티클 시스템
+- [프레임(Frame)](./프레임(Frame)/README.md) : 애니메이션을 이루는 정지 화면 한 장, requestAnimationFrame
+- [보간(Interpolation)](./보간(Interpolation)/README.md) : 알고 있는 두 값 사이의 값을 계산해 채우는 일
+
+<br/>
+
+## 웹 접근성
+- [접근성(Accessibility)](./접근성(Accessibility)/README.md) : 장애가 있거나 보조 기술을 쓰는 사람도 웹을 쓸 수 있게 하는 성질
+- [ARIA(Accessible Rich Internet Applications)](./ARIA(Accessible%20Rich%20Internet%20Applications)/README.md) : 요소의 역할, 상태, 이름을 보조 기술에 알려 주는 속성 모음, role
+- [화면 낭독기(Screen Reader)](./화면%20낭독기(Screen%20Reader)/README.md) : 화면의 내용을 소리나 점자로 전해 주는 보조 기술
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Markup_Style, NextJS 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 NextJS, K8S, OpenSource, Python, React, 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

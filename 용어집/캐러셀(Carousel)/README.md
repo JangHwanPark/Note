@@ -23,5 +23,6 @@ carousel은 캐러셀로 쓰고 읽는다. 강세는 마지막 음절 "셀"에 �
 ## 이 용어가 나오는 노트
 - [캐러셀 슬라이드](../../Libraries/GSAP/07_캐러셀%20슬라이드(Carousel)/README.md)는 GSAP 트윈으로 이동과 무한 캐러셀을 만든다
 - [React 캐러셀](../../React/UI%20컴포넌트%20만들기(Building%20UI%20Components)/캐러셀(Carousel)/README.md)은 원리와 GSAP 없이 만드는 법을 다룬다
+- [세로 가운데 정렬](../../Markup_Style/CSS/세로%20가운데%20정렬(Vertical%20Centering)/README.md)의 Tailwind 절은 캐러셀의 이전, 다음 버튼을 세로 정중앙에 두는 방법을 다룬다
 
 [용어집 목차](../README.md)

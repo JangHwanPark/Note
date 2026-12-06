@@ -26,5 +26,7 @@ easing은 이징으로 쓰고 읽는다. ease는 "이즈"이고 s가 z 소리라
 - [이징](../../Libraries/GSAP/02_이징(Easing)/README.md)은 이징이 동작하는 방식과 GSAP의 이징 계열을 다룬다
 - [애니메이션 종류](../../Libraries/GSAP/03_애니메이션%20종류(Animation%20Types)/README.md)
 - [스크롤 시점 애니메이션](../../Libraries/GSAP/10_스크롤%20시점%20애니메이션(Scroll-triggered%20Animation)/README.md)은 `scrub` 과 함께 `ease: "none"` 을 쓰는 이유를 다룬다
+- [트랜지션과 애니메이션](../../Markup_Style/CSS/트랜지션과%20애니메이션(Transition%20and%20Animation)/README.md)의 타이밍 함수 절은 CSS의 `ease`, `ease-in`, `ease-out` 같은 속도 곡선을 다룬다
+- [Canvas와 GSAP](../../Markup_Style/Canvas/Canvas와%20GSAP(Canvas%20and%20GSAP)/README.md)은 Canvas 그림을 움직일 때도 이징을 그대로 쓰는 예를 다룬다
 
 [용어집 목차](../README.md)
