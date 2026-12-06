@@ -121,7 +121,7 @@ app.py:10: error: Incompatible return value type (got "int", expected "str")  [r
 Found 4 errors in 1 file (checked 1 source file)
 ```
 
-몇 번째 줄에서 무엇이 어긋났는지 알려 준다. 4줄의 두 오류는 `int` 자리에 `str` 을 넘겼다는 뜻으로, 인자마다 하나씩 나왔다. 7줄은 `int` 변수에 `str` 을 넣었다는 뜻이다. 10줄은 `str` 을 돌려준다고 해 놓고 `int` 를 돌려줬다는 뜻이다.
+몇 번째 줄에서 무엇이 어긋났는지 알려 준다. 4줄의 두 오류는 `int` 자리에 `str` 을 넘겼다는 뜻으로, 인수마다 하나씩 나왔다. 7줄은 `int` 변수에 `str` 을 넣었다는 뜻이다. 10줄은 `str` 을 돌려준다고 해 놓고 `int` 를 돌려줬다는 뜻이다.
 2장의 `age = "스무 살"` 은 파이썬에서는 문제없이 실행된다. 하지만 mypy는 적어 둔 힌트나 처음 넣은 값을 보고 `age` 를 `int` 변수로 판단하고, 다른 자료형을 넣으면 알려 준다.
 
 ### 편집기의 도움

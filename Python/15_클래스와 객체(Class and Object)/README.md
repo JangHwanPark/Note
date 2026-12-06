@@ -86,7 +86,7 @@ hero.take_damage(20)
 Character.take_damage(hero, 20)   # 위와 같은 동작
 ```
 
-`hero.take_damage(20)` 은 파이썬이 내부적으로 `Character.take_damage(hero, 20)` 으로 바꿔 실행하는 것과 같다. 점 앞의 객체가 첫 번째 인자 `self` 로 자동으로 들어간다. 그래서 메서드를 정의할 때는 첫 번째 매개변수로 `self` 를 꼭 쓰고, 부를 때는 넘기지 않는다.
+`hero.take_damage(20)` 은 파이썬이 내부적으로 `Character.take_damage(hero, 20)` 으로 바꿔 실행하는 것과 같다. 점 앞의 객체가 첫 번째 인수 `self` 로 자동으로 들어간다. 그래서 메서드를 정의할 때는 첫 번째 매개변수로 `self` 를 꼭 쓰고, 부를 때는 넘기지 않는다.
 `self.hp = hp` 는 넘겨받은 값 `hp` 를 이 객체의 속성 `hp` 에 저장하라는 뜻이다. `self.` 없이 `hp = hp` 라고 쓰면 11장의 지역 변수가 되어 메서드가 끝날 때 사라진다.
 
 <br/>

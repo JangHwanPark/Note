@@ -176,7 +176,7 @@ const pair2 = createPair(true, "x");
 // pair2의 타입은 { a: boolean; b: string } (둘 다 추론)
 ```
 
-타입 인자를 하나도 적지 않으면 기본값보다 추론이 먼저다. 그래서 `pair2` 의 U는 `"x"` 를 보고 string으로 정해진다. 앞쪽 일부만 적으면 나머지는 추론하지 않고 기본값을 쓴다. `createPair<boolean>(true, 10)` 의 U가 number인 것은 10을 보고 추론한 것이 아니라 기본값이기 때문이다.
+타입 인수를 하나도 적지 않으면 기본값보다 추론이 먼저다. 그래서 `pair2` 의 U는 `"x"` 를 보고 string으로 정해진다. 앞쪽 일부만 적으면 나머지는 추론하지 않고 기본값을 쓴다. `createPair<boolean>(true, 10)` 의 U가 number인 것은 10을 보고 추론한 것이 아니라 기본값이기 때문이다.
 
 <br/>
 

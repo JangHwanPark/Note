@@ -72,7 +72,7 @@ eBay 필터 패턴은 주 버튼(primary call to action)이 숫자로 된 전체
 const facet = (group, test) => PRODUCTS.filter((p) => matches(p, f, group) && test(p)).length;
 ```
 
-`matches(p, f, group)` 의 세 번째 인자는 건너뛸 묶음이다. 실제 서비스에서는 이 계산을 검색 서버가 한다. 상품 분류처럼 한 상품이 한 값만 갖는 묶음이라면, 이렇게 센 수는 그 선택지를 더 골랐을 때 늘어나는 결과 수와 같다.
+`matches(p, f, group)` 의 세 번째 인수는 건너뛸 묶음이다. 실제 서비스에서는 이 계산을 검색 서버가 한다. 상품 분류처럼 한 상품이 한 값만 갖는 묶음이라면, 이렇게 센 수는 그 선택지를 더 골랐을 때 늘어나는 결과 수와 같다.
 
 브랜드처럼 선택지가 수십 개를 넘는 묶음을 줄여 보이거나 그 안에서 찾게 하는 방법은 [선택지가 많은 필터](../선택지가%20많은%20필터(Filters%20with%20Many%20Options)/README.md) 노트에 있다.
 
