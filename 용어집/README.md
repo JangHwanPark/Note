@@ -65,6 +65,18 @@
 
 <br/>
 
+## 아키텍처
+- [아키텍처(Architecture)](./아키텍처(Architecture)/README.md) : 시스템이나 프로그램을 덩어리로 나누고 잇는 큰 구조
+- [API(Application Programming Interface)](./API(Application%20Programming%20Interface)/README.md) : 프로그램끼리 서로의 기능을 쓰도록 정해 둔 접점
+- [BFF(Backend For Frontend)](./BFF(Backend%20For%20Frontend)/README.md) : 웹, 모바일처럼 프론트엔드 하나를 위해 두는 전용 백엔드 계층, 프론트엔드와 백엔드
+- [레이어(Layer)](./레이어(Layer)/README.md) : 역할에 따라 위아래로 나눈 한 층, 계층
+- [슬라이스(Slice)](./슬라이스(Slice)/README.md) : FSD에서 레이어 안을 도메인별로 나눈 폴더
+- [세그먼트(Segment)](./세그먼트(Segment)/README.md) : FSD에서 슬라이스 안을 쓰임별로 나눈 폴더
+- [도메인(Domain)](./도메인(Domain)/README.md) : 프로그램이 다루는 업무 영역, 네트워크의 이름 구역
+- [SaaS(Software as a Service)](./SaaS(Software%20as%20a%20Service)/README.md) : 설치하지 않고 접속해 쓰는 소프트웨어, PaaS와 IaaS
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Architecture(BFF, FSD, SaaS, 아키텍처 종류 4개 노트)
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 JavaScript, Markup_Style, NextJS 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
