@@ -8,7 +8,7 @@
 ## 소프트웨어 테스트
 - [테스트 케이스(Test Case)](./테스트%20케이스(Test%20Case)/README.md) : 무엇을 확인할지 하나의 경우로 정해 적은 것
 - [살충제 역설(Pesticide Paradox)](./살충제%20역설(Pesticide%20Paradox)/README.md) : 같은 TC만 반복하면 새 결함을 못 찾게 되는 현상
-- [시드(Seed)](./시드(Seed)/README.md) : 테스트 전에 DB에 미리 깔아 두는 예시 데이터
+- [시드(Seed)](./시드(Seed)/README.md) : 테스트 전에 데이터베이스에 미리 넣어 두는 데이터, 난수 생성기의 처음 값
 - [커버리지(Coverage)](./커버리지(Coverage)/README.md) : 테스트가 코드의 얼마만큼을 실행했는지 나타낸 비율, 구문과 분기 커버리지
 - [회귀(Regression)](./회귀(Regression)/README.md) : 잘 되던 기능이 변경 뒤에 안 되게 되는 것, 회귀 테스트
 - [거짓 음성(False Negative)](./거짓%20음성(False%20Negative)/README.md) : 문제가 있는데 검사가 문제없다고 판정하는 것, 거짓 양성과의 차이
@@ -198,8 +198,3 @@
 - [해제 후 사용(Use-After-Free)](./해제%20후%20사용(Use-After-Free)/README.md) : 이미 돌려준 메모리를 계속 쓰는 결함, UAF
 - [서버 측 요청 위조(Server-Side Request Forgery)](./서버%20측%20요청%20위조(Server-Side%20Request%20Forgery)/README.md) : 서버를 시켜 다른 곳, 특히 내부 서비스로 요청을 보내게 만드는 공격, SSRF
 - [웹 방화벽(Web Application Firewall)](./웹%20방화벽(Web%20Application%20Firewall)/README.md) : HTTP 요청을 검사해 공격으로 보이는 요청을 막는 장치, WAF
-
-<br/>
-
-## 더 볼 것 (TODO)
-- 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
