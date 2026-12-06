@@ -198,3 +198,16 @@
 - [해제 후 사용(Use-After-Free)](./해제%20후%20사용(Use-After-Free)/README.md) : 이미 돌려준 메모리를 계속 쓰는 결함, UAF
 - [서버 측 요청 위조(Server-Side Request Forgery)](./서버%20측%20요청%20위조(Server-Side%20Request%20Forgery)/README.md) : 서버를 시켜 다른 곳, 특히 내부 서비스로 요청을 보내게 만드는 공격, SSRF
 - [웹 방화벽(Web Application Firewall)](./웹%20방화벽(Web%20Application%20Firewall)/README.md) : HTTP 요청을 검사해 공격으로 보이는 요청을 막는 장치, WAF
+
+<br/>
+
+## 로그인과 인증
+- [인증(Authentication)](./인증(Authentication)/README.md) : 접속한 사람이 자기가 주장하는 그 사용자가 맞는지 확인하는 일
+- [인가(Authorization)](./인가(Authorization)/README.md) : 인증을 마친 사용자가 무엇을 할 수 있는지 정하는 일, 401과 403
+- [인증 요소(Authentication Factor)](./인증%20요소(Authentication%20Factor)/README.md) : 자기임을 증명하는 증거의 종류, 아는 것과 가진 것과 몸 자체
+- [다중 인증(Multi-Factor Authentication)](./다중%20인증(Multi-Factor%20Authentication)/README.md) : 서로 다른 인증 요소를 둘 이상 묶는 인증, MFA와 2단계 인증의 차이
+- [OTP(One-Time Password)](./OTP(One-Time%20Password)/README.md) : 한 번만 쓰고 버리는 일회용 비밀번호, TOTP
+- [SSO(Single Sign-On)](./SSO(Single%20Sign-On)/README.md) : 한 번 로그인으로 여러 서비스를 쓰는 방식, 신원 제공자(IdP)와 함께 로그아웃
+- [세션(Session)](./세션(Session)/README.md) : 서버가 로그인 상태를 저장하고 브라우저는 세션 ID만 가지는 방식
+- [토큰(Token)](./토큰(Token)/README.md) : 로그인했다는 것을 대신 보여 주는 증명값, JWT
+- [소셜 로그인(Social Login)](./소셜%20로그인(Social%20Login)/README.md) : 구글, 카카오 같은 다른 서비스 계정으로 로그인하는 방식, OAuth 2.0과 OpenID Connect
