@@ -1,7 +1,7 @@
 ## 소프트웨어 테스트란 ?
 - 소프트웨어 테스트(Software Test)는 프로그램이 요구한 대로 동작하는지 확인하고 결함을 찾는 활동이다
 - test의 사전적 의미는 시험, 검사로, 정해 둔 기준에 맞는지 확인한다는 뜻이다
-- 이 폴더는 QA 이론, QA 관점, 게임 QA 프로세스, 리비전, QA 에세이, 테스트 자동화와 Playwright, 부하 테스트, API 테스트를 정리한다
+- 이 폴더는 QA 이론, QA 관점, 게임 QA 프로세스, 리비전, QA 에세이, 테스트 자동화와 Playwright, 부하 테스트, API 테스트, 로그인 인증 테스트를 정리한다
 
 <br/>
 
@@ -16,6 +16,7 @@
 - [Playwright](./Playwright) : Playwright 실행 명령어, POM, 인증 상태 저장, test/expect/page API 레퍼런스
 - [JMeter 부하 테스트](./JMeter%20부하%20테스트(JMeter%20Load%20Testing)) : 부하 테스트의 목적과 종류, Thread Group과 Ramp-Up, 요소의 적용 범위, CLI 실행
 - [API 테스트 체크리스트](./API%20테스트%20체크리스트(API%20Test%20Checklist)) : RFC 9110 기준 메서드별 검증 포인트와 Postman 예시, 연습용 API가 표준과 다른 곳
+- [로그인 인증 테스트](./로그인%20인증%20테스트(Login%20and%20Authentication%20Testing)/README.md) : 로그인 인증 방식 12가지와 방식별 확인 포인트, 인증과 인가, 인증 요소와 다중 인증, 실패와 만료 경로를 먼저 보는 이유
 
 <br/>
 
