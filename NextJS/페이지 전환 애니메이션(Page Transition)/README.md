@@ -81,4 +81,4 @@ export default function Template({ children }: { children: ReactNode }) {
 
 <br/>
 
-[목차](..)
+[목차](../README.md)

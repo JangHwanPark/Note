@@ -43,7 +43,7 @@ export const getProgress = (startDateStr, endDateStr, now = Date.now()) => {
 };
 ```
 
-`now` 를 인자로 받게 한 것은 결과를 확인하기 쉽게 하기 위해서다. 기본값은 지금 시각이지만, 날짜를 직접 넣으면 오늘이 언제든 같은 결과를 볼 수 있다.
+`now` 를 인수로 받게 한 것은 결과를 확인하기 쉽게 하기 위해서다. 기본값은 지금 시각이지만, 날짜를 직접 넣으면 오늘이 언제든 같은 결과를 볼 수 있다.
 
 ```js
 const t = (s) => new Date(s).getTime();

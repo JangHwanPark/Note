@@ -86,4 +86,4 @@ export default async function DashboardPage() {
 
 <br/>
 
-[목차](..)
+[목차](../README.md)

@@ -1,5 +1,5 @@
 ## 무슨 일이 있었나
-- 2025년 12월 3일 React 팀이 리액트 서버 컴포넌트(React Server Components, RSC)의 원격 코드 실행 취약점 CVE-2025-55182를 공개했다. 별명은 React2Shell, CVSS는 만점인 10.0이다
+- 2025년 12월 3일 React 팀이 리액트 서버 컴포넌트(React Server Components, RSC)의 원격 코드 실행 취약점 CVE-2025-55182를 공개했다. 별명은 React2Shell, CVSS는 v3.1 기준 만점인 10.0이다
 - 인증 없이 조작한 HTTP 요청 하나로 서버의 Node.js 프로세스에서 코드를 실행할 수 있었다
 - 공개 당일부터 공격이 관측됐고, CISA는 이틀 뒤인 12월 5일 KEV에 등재했다
 

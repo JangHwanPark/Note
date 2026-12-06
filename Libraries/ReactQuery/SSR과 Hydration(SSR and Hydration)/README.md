@@ -42,7 +42,7 @@ jsdom에서 서버 쪽 `QueryClient` 로 `users`, `projects` 를 prefetch하고 
 
 ## 전체 흐름
 1. 페이지의 서버 컴포넌트에서 `QueryClient` 를 만들고 `prefetchQuery` 로 데이터를 받아 캐시에 넣는다
-2. `dehydrate(queryClient)` 로 캐시를 직렬화해 `HydrationBoundary` 의 `state` 로 넘긴다. `HydrationBoundary` 는 클라이언트 컴포넌트라서, 이 값은 서버 컴포넌트가 클라이언트 컴포넌트에 넘기는 props로 함께 전달된다
+2. `dehydrate(queryClient)` 로 캐시를 평범한 객체로 바꿔 `HydrationBoundary` 의 `state` 로 넘긴다. 이 객체를 문자열로 직렬화하는 일은 Next.js가 맡는다. `HydrationBoundary` 는 클라이언트 컴포넌트라서, 이 값은 서버 컴포넌트가 클라이언트 컴포넌트에 넘기는 props로 함께 전달된다
 3. 브라우저에서 `HydrationBoundary` 가 받은 캐시를 `QueryClientProvider` 의 캐시에 채운다
 4. 그 아래 컴포넌트가 같은 `queryKey` 로 `useQuery` 를 부르면 채워진 데이터를 바로 쓴다
 

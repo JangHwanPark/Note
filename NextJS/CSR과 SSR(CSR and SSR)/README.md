@@ -3,7 +3,7 @@
 - Next.js App Router는 둘 중 하나를 고르는 구조가 아니다. 첫 화면은 서버에서 HTML로 만들고(빌드할 때든 요청이 올 때든), 그 뒤 브라우저에서 JavaScript를 붙여 움직이게 한다
 - 이 노트는 Next.js 16.4 공식 문서(`next` 16.4.2 패키지에 들어 있는 문서)를 기준으로, App Router에서 어떤 코드가 어디서 렌더링되는지를 정리한다
 
-CSR, SSR, SSG, 하이드레이션의 일반 개념은 [클라이언트-서버 구조 프론트엔드 관점](../../CS_Basic/클라이언트-서버%20구조%20프론트엔드%20관점(Frontend))에 정리했다. 여기서는 그 개념이 Next.js에서 어떻게 나타나는지를 본다.
+CSR, SSR, SSG, 하이드레이션의 일반 개념은 [클라이언트-서버 구조 프론트엔드 관점](../../CS_Basic/클라이언트-서버%20구조%20프론트엔드%20관점(Frontend)/README.md)에 정리했다. 여기서는 그 개념이 Next.js에서 어떻게 나타나는지를 본다.
 
 <br/>
 
@@ -115,7 +115,7 @@ const Chart = dynamic(() => import('../components/chart'), { ssr: false })
 
 `ssr: false` 는 클라이언트 컴포넌트 안에서만 쓸 수 있다. 서버 컴포넌트에서 쓰면 `` `ssr: false` is not allowed with `next/dynamic` in Server Components `` 오류가 난다(`next` 16.4.2에 들어 있는 메시지로 확인). 이 제한이 몇 버전부터 생겼는지는 확인 필요.
 
-데이터만 브라우저에서 가져오는 경우도 있다. 화면 틀은 서버에서 만들고, 사용자 조작에 따라 자주 바뀌는 데이터는 클라이언트 컴포넌트에서 React Query 같은 도구로 가져오는 방식이다. 어느 요청을 서버와 브라우저 중 어디서 할지는 [Next.js에서 React Query 요청 위치 정리](../React%20Query%20요청%20위치(Where%20to%20Fetch%20with%20React%20Query))에서 이어서 정리한다.
+데이터만 브라우저에서 가져오는 경우도 있다. 화면 틀은 서버에서 만들고, 사용자 조작에 따라 자주 바뀌는 데이터는 클라이언트 컴포넌트에서 React Query 같은 도구로 가져오는 방식이다. 어느 요청을 서버와 브라우저 중 어디서 할지는 [Next.js에서 React Query 요청 위치 정리](../React%20Query%20요청%20위치(Where%20to%20Fetch%20with%20React%20Query)/README.md)에서 이어서 정리한다.
 
 <br/>
 
@@ -130,4 +130,4 @@ const Chart = dynamic(() => import('../components/chart'), { ssr: false })
 
 <br/>
 
-[목차](..)
+[목차](../README.md)

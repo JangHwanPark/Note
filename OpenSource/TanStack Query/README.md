@@ -66,7 +66,7 @@ if (
 }
 ```
 
-`fnAncestor`가 ArrowFunctionExpression일 때 `id`는 항상 `undefined`이므로 early return이 일어난다. 즉 룰은 PascalCase로 선언된 *function declaration 컴포넌트만* 검사하고 있었고 arrow function 컴포넌트는 검사 범위 밖이었다. 이 케이스가 valid로 통과되는 이유는 **버그**였고, 내가 한 일은 그 버그를 *"정상 동작"이라고 박제하는 테스트* 를 추가한 것이었다.
+`fnAncestor`가 ArrowFunctionExpression일 때 `id`는 항상 비어 있으므로 early return이 일어난다. 리뷰와 커밋 메시지에는 `undefined`라고 적었지만, 실제로 @typescript-eslint/typescript-estree 8.74.0으로 파싱해 보면 화살표 함수의 `id`는 `null`이다. 룰의 조건식은 둘 다 이름이 없는 것으로 보고 걸러 내므로 결론은 같다. 즉 룰은 PascalCase로 선언된 *function declaration 컴포넌트만* 검사하고 있었고 arrow function 컴포넌트는 검사 범위 밖이었다. 이 케이스가 valid로 통과되는 이유는 **버그**였고, 내가 한 일은 그 버그를 *"정상 동작"이라고 박제하는 테스트* 를 추가한 것이었다.
 
 <br/>
 
