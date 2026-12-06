@@ -28,5 +28,6 @@ argument는 아규먼트로 읽는다. 강세는 첫 음절 "아"에 둔다(사�
 ## 이 용어가 나오는 노트
 - [문자열](../../JavaScript/문자열(String)/README.md)의 인수를 다루는 규칙 절
 - [파이썬 함수](../../Python/11_함수(Function)/README.md)의 매개변수와 인자 절
+- [가변과 불변 자료형](../../Python/16_가변과%20불변%20자료형(Mutable%20and%20Immutable)/README.md)의 함수에 값을 넘길 때 절은 가변 객체를 인수로 넘기면 함수 밖에서도 바뀌는 이유를 다룬다
 
 [용어집 목차](../README.md)

@@ -31,5 +31,6 @@ standard output은 스탠더드 아웃풋으로 읽는다. stdout은 "스탠더�
 ## 이 용어가 나오는 노트
 - [콘솔 출력](../../JavaScript/콘솔%20출력(console.log%20and%20process.stdout.write)/README.md)은 표준 출력에 쓰는 두 방법과 출력이 많을 때 빠르게 쓰는 법을 다룬다
 - [입력 받기](../../Algorithm/입력%20받기(Reading%20Input)/README.md)
+- [입력과 출력](../../Python/06_입력과%20출력(Input%20and%20Output)/README.md)은 표준 출력에 쓰는 파이썬 `print()` 와 `sep`, `end` 를 다룬다
 
 [용어집 목차](../README.md)

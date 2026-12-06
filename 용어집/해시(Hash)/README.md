@@ -25,6 +25,7 @@ hash는 해시로 쓰고 읽는다. 영어로는 끝소리 sh 때문에 "해쉬"
 - [해시](../../Algorithm/해시(Hash)/README.md)
 - [해시 함수](../../Algorithm/해시(Hash)/해시%20함수(Hash%20Function)/README.md)는 좋은 해시 함수의 조건과 직접 만들어 보기를 다룬다
 - [해시 테이블](../../Algorithm/해시(Hash)/해시%20테이블(Hash%20Table)/README.md)은 동작, 충돌 처리, 시간 복잡도를 다룬다
+- [가변과 불변 자료형](../../Python/16_가변과%20불변%20자료형(Mutable%20and%20Immutable)/README.md)의 딕셔너리 키와 집합 원소 절은 딕셔너리 키에 해시 가능한 값만 쓰는 이유를 해시값으로 설명한다
 - 서로 다른 key가 같은 칸으로 계산되는 일은 [충돌](../충돌(Collision)/README.md)에 정리했다
 
 [용어집 목차](../README.md)

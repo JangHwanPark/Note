@@ -143,6 +143,17 @@
 
 <br/>
 
+## 파이썬
+- [입출력(Input and Output)](./입출력(Input%20and%20Output)/README.md) : 프로그램 밖에서 값이 들어오고 밖으로 나가는 것, I/O
+- [이스케이프 문자(Escape Character)](./이스케이프%20문자(Escape%20Character)/README.md) : 백슬래시 뒤에 붙여 특별한 의미를 갖게 한 글자, raw string
+- [구분자(Separator)](./구분자(Separator)/README.md) : 값과 값 사이의 경계로 쓰는 글자, print의 sep과 split
+- [형 변환(Type Conversion)](./형%20변환(Type%20Conversion)/README.md) : 값의 자료형을 다른 자료형으로 바꾸는 것, 명시적 변환과 암묵적 변환
+- [포맷 문자열(f-string)](./포맷%20문자열(f-string)/README.md) : 문자열 안에 변수나 식의 값을 끼워 넣어 만드는 문자열
+- [객체(Object)](./객체(Object)/README.md) : 데이터와 그 데이터를 다루는 동작을 함께 가진 하나의 값, 클래스와 인스턴스
+- [동일성(Identity)](./동일성(Identity)/README.md) : 두 이름이 같은 객체 하나를 가리키는지, is와 ==, id()
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Python, React, 게임 디자인, 프론트엔드 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 React, 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

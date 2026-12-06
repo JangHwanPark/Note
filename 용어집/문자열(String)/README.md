@@ -23,5 +23,6 @@ string은 스트링으로 쓰고 읽는다. 하나뿐인 음절에 강세가 있
 - [문자열](../../JavaScript/문자열(String)/README.md)은 `substring()` 과 `slice()` 로 문자열을 자르는 법을 다룬다
 - [알고리즘 문자열](../../Algorithm/문자열(String)/README.md)은 찾기, 바꾸기, 지우기 같은 코딩 테스트 문자열 문제를 다룬다
 - [파이썬 문자열](../../Python/04_문자열(String)/README.md)
+- [입력과 출력](../../Python/06_입력과%20출력(Input%20and%20Output)/README.md)은 `input()` 이 입력을 항상 문자열로 돌려준다는 점을 다룬다
 
 [용어집 목차](../README.md)

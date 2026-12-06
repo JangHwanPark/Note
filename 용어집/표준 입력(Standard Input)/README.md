@@ -24,5 +24,6 @@ standard input은 스탠더드 인풋으로 읽는다. stdin은 "스탠더드 �
 
 ## 이 용어가 나오는 노트
 - [입력 받기](../../Algorithm/입력%20받기(Reading%20Input)/README.md)는 입력 형태별로 자르는 법과 로컬과 채점 서버의 차이를 다룬다
+- [입력과 출력](../../Python/06_입력과%20출력(Input%20and%20Output)/README.md)은 파이썬 `input()` 으로 키보드 입력을 한 줄씩 받는 법을 다룬다
 
 [용어집 목차](../README.md)
