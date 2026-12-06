@@ -30,5 +30,7 @@ accessibility는 액세서빌리티로 읽는다. 강세는 넷째 음절 "빌"�
 - [div를 제목으로 만들기](../../Markup_Style/웹%20접근성(Web%20Accessibility)/div를%20제목으로%20만들기(ARIA%20Heading)/README.md)는 화면 낭독기 사용자를 위해 `<h1>` ~ `<h6>` 를 먼저 써야 하는 이유를 다룬다
 - [Canvas와 GSAP](../../Markup_Style/Canvas/Canvas와%20GSAP(Canvas%20and%20GSAP)/README.md)의 렌더링 방식의 차이 절은 DOM 요소는 접근성 정보를 가지지만 Canvas에는 픽셀만 남는다는 점을 다룬다
 - [Canvas 애니메이션 유형](../../Markup_Style/Canvas/Canvas%20애니메이션%20유형(Canvas%20Animation%20Types)/README.md)의 고를 때 생각할 것 절은 동작 줄이기를 켠 사용자를 다룬다
+- [같은 화면에서 주소만 바뀔 때](../../프론트엔드(Frontend)/같은%20화면에서%20주소만%20바뀔%20때(URL%20Changes%20Within%20a%20Screen)/README.md)는 주소만 바뀌는 조작에서 포커스를 두는 곳과 결과 수 알림, 탭 패턴을 다룬다
+- [되돌리기와 확인 대화 상자](../../프론트엔드(Frontend)/되돌리기와%20확인%20대화%20상자(Undo%20and%20Confirmation%20Dialogs)/README.md)의 접근성 절은 되돌리기와 확인을 함께 다루는 WCAG 3.3.4, 3.3.6과 버튼 이름, 포커스 옮기기를 다룬다
 
 [용어집 목차](../README.md)

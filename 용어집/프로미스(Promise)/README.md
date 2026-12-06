@@ -25,5 +25,6 @@ promise는 프로미스로 쓰고 읽는다. 강세는 첫 음절 "프로"에 �
 ## 이 용어가 나오는 노트
 - [프로미스](../../JavaScript/프로미스(Promise)/README.md)는 프로미스의 상태와 콜백 헬을 푸는 법을 다룬다
 - [비동기 코드 테스트](../../Libraries/Jest/03_비동기%20코드%20테스트(Async%20Testing)/README.md)의 프로미스를 사용한 테스트 절
+- [되돌리기와 확인 대화 상자](../../프론트엔드(Frontend)/되돌리기와%20확인%20대화%20상자(Undo%20and%20Confirmation%20Dialogs)/README.md)의 어느 버튼으로 닫혔는지 받기 절은 `<dialog>` 확인 대화 상자를 프로미스로 감싸 `await` 로 대답을 기다린다
 
 [용어집 목차](../README.md)

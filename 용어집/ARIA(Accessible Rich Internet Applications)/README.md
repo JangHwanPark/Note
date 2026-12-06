@@ -37,5 +37,7 @@ ARIA는 글자를 하나씩 읽지 않고 아리아라고 읽는다(확인 필�
 
 ## 이 용어가 나오는 노트
 - [div를 제목으로 만들기](../../Markup_Style/웹%20접근성(Web%20Accessibility)/div를%20제목으로%20만들기(ARIA%20Heading)/README.md)는 ARIA의 뜻과 `role="heading"`, `aria-level`, `aria-label` 과 `aria-labelledby` 가 제목을 만들지 않는 이유를 다룬다
+- [같은 화면에서 주소만 바뀔 때](../../프론트엔드(Frontend)/같은%20화면에서%20주소만%20바뀔%20때(URL%20Changes%20Within%20a%20Screen)/README.md)는 결과 수를 알리는 `role="status"`, 탭의 `role="tablist"`, `aria-selected`, 페이지 링크의 `aria-current="page"` 를 다룬다
+- [되돌리기와 확인 대화 상자](../../프론트엔드(Frontend)/되돌리기와%20확인%20대화%20상자(Undo%20and%20Confirmation%20Dialogs)/README.md)의 포커스 절은 `<dialog>` 에 `role="alertdialog"` 와 `aria-labelledby`, `aria-describedby` 를 준 예를 다룬다
 
 [용어집 목차](../README.md)

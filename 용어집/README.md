@@ -168,6 +168,17 @@
 
 <br/>
 
+## 프론트엔드 화면 동작
+- [쿼리스트링(Query String)](./쿼리스트링(Query%20String)/README.md) : 주소의 ? 다음부터 # 앞까지 조건을 적은 부분, 검색어와 필터를 담는 자리, URLSearchParams
+- [방문 기록(History)](./방문%20기록(History)/README.md) : 탭이 거쳐 온 주소의 목록, History API의 pushState와 replaceState, popstate
+- [포커스(Focus)](./포커스(Focus)/README.md) : 지금 키보드 입력을 받는 단 하나의 요소, 옮길 때와 그대로 둘 때
+- [상태 메시지(Status Message)](./상태%20메시지(Status%20Message)/README.md) : 포커스를 옮기지 않고 결과를 알리는 글, role=status와 WCAG 4.1.3
+- [되돌리기(Undo)](./되돌리기(Undo)/README.md) : 방금 한 행동을 없던 일로 돌리는 기능, 실행 취소를 만드는 두 방식
+- [대화 상자(Dialog)](./대화%20상자(Dialog)/README.md) : 프로그램이 사용자에게 묻고 대답을 받는 창, 확인 대화 상자와 dialog 요소
+- [모달(Modal)](./모달(Modal)/README.md) : 대답하기 전까지 뒤의 화면을 막는 창, 모달 대화 상자 패턴과 showModal
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 프론트엔드(같은 화면에서 주소만 바뀔 때, 되돌리기와 확인 대화 상자)
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 B 그룹(일부만 정리된 노트) 확인: CS_Basic 설계, Architecture 모노레포, NextJS CSR과 SSR, 보안 원격 코드 실행 사태 정리(목차와 01~04장)
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

@@ -31,5 +31,7 @@ screen reader는 스크린 리더로 읽는다. screen은 한 음절이고, read
 ## 이 용어가 나오는 노트
 - [div를 제목으로 만들기](../../Markup_Style/웹%20접근성(Web%20Accessibility)/div를%20제목으로%20만들기(ARIA%20Heading)/README.md)는 화면 낭독기 사용자가 제목으로 페이지 구조를 파악한다는 점과, 실제 낭독기에서는 확인하지 않았다는 점을 적었다
 - [Canvas와 GSAP](../../Markup_Style/Canvas/Canvas와%20GSAP(Canvas%20and%20GSAP)/README.md)의 렌더링 방식의 차이 절은 화면 낭독기가 Canvas 그림을 읽지 못한다는 점을 다룬다
+- [같은 화면에서 주소만 바뀔 때](../../프론트엔드(Frontend)/같은%20화면에서%20주소만%20바뀔%20때(URL%20Changes%20Within%20a%20Screen)/README.md)는 스크린 리더라는 이름으로, 포커스를 옮기지 않을 때 결과가 바뀐 것을 알리는 방법을 다룬다
+- [되돌리기와 확인 대화 상자](../../프론트엔드(Frontend)/되돌리기와%20확인%20대화%20상자(Undo%20and%20Confirmation%20Dialogs)/README.md)는 실행 취소 결과를 보이지 않는 상태 문단으로 알리고, 실제 스크린 리더로는 확인하지 못했다는 점을 적었다
 
 [용어집 목차](../README.md)
