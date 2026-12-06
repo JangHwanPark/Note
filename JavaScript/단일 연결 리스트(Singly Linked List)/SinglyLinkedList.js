@@ -28,7 +28,7 @@ class SinglyLinkedList {
     this.length = 0;
   }
   
-  // 추가할 값을 인자로 받음
+  // 추가할 값을 인수로 받음
   push(val) {
     // this.head = val;
     // this.tail = val;
@@ -84,7 +84,7 @@ class SinglyLinkedList {
     }
   }
   
-  // shift 메소드는 아무런 인자를 받지 않음
+  // shift 메소드는 아무런 인수를 받지 않음
   shift() {
     // 1. 리스트에 노드가 없을경우 (비어있는 경우) undefined 를 반환
     if (!this.head) return undefined;
@@ -101,7 +101,7 @@ class SinglyLinkedList {
     return currentHead;
   }
   
-  // unshift 는 추가하려는 값을 인자로 받음
+  // unshift 는 추가하려는 값을 인수로 받음
   unshift(val) {
     // 1. 새로운 노드 생성
     let newNode = new Node(val);
@@ -119,7 +119,7 @@ class SinglyLinkedList {
     return this;
   }
   
-  // 인덱스를 인자로 받음
+  // 인덱스를 인수로 받음
   get(index) {
     // 인덱스가 유효한지 확인해야함
     // 인덱스가 유효하지 않을경우 (음수거나 리스트 길이보다 클경우)
@@ -138,7 +138,7 @@ class SinglyLinkedList {
     return current;
   }
   
-  // set 은 인덱스와 업데이트할 값 두개를 인자로 받음
+  // set 은 인덱스와 업데이트할 값 두개를 인수로 받음
   set(index, val) {
     let foundNode = this.get(index);
     if (foundNode) {
