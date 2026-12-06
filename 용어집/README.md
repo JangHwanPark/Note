@@ -62,6 +62,14 @@
 - [콜백(Callback)](./콜백(Callback)/README.md) : 넘겨 둔 함수를 정해진 때에 상대가 불러 주는 것
 - [프로미스(Promise)](./프로미스(Promise)/README.md) : 비동기 작업의 나중 결과를 담는 객체
 - [트랜스파일(Transpile)](./트랜스파일(Transpile)/README.md) : 소스 코드를 비슷한 수준의 다른 소스 코드로 바꾸는 일, Babel
+- [문자열(String)](./문자열(String)/README.md) : 글자를 순서대로 이어 놓은 값
+- [인덱스(Index)](./인덱스(Index)/README.md) : 순서가 있는 값에서 각 자리에 붙인 번호
+- [불변(Immutable)](./불변(Immutable)/README.md) : 한 번 만든 값을 바꿀 수 없는 성질
+- [메서드(Method)](./메서드(Method)/README.md) : 객체에 딸린 함수
+- [인수(Argument)](./인수(Argument)/README.md) : 함수를 부를 때 넘기는 실제 값, 매개변수와의 차이
+- [콘솔(Console)](./콘솔(Console)/README.md) : 프로그램과 글자로 주고받는 화면
+- [표준 출력(Standard Output)](./표준%20출력(Standard%20Output)/README.md) : 프로그램에 처음부터 연결된 출력 통로
+- [스트림(Stream)](./스트림(Stream)/README.md) : 데이터를 조금씩 흘려보내는 통로
 
 <br/>
 
@@ -78,5 +86,5 @@
 <br/>
 
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 JavaScript, Markup_Style, NextJS 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Markup_Style, NextJS 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
