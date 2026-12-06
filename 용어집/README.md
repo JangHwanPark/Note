@@ -185,6 +185,21 @@
 
 <br/>
 
+## 보안
+- [취약점(Vulnerability)](./취약점(Vulnerability)/README.md) : 공격자가 이용해 허락되지 않은 일을 할 수 있는 결함
+- [원격 코드 실행(Remote Code Execution)](./원격%20코드%20실행(Remote%20Code%20Execution)/README.md) : 네트워크 요청만으로 서버가 공격자의 코드를 실행하게 만드는 취약점, RCE
+- [웹셸(Web Shell)](./웹셸(Web%20Shell)/README.md) : 웹 서버 경로에 심어 두고 브라우저 요청으로 명령을 실행하는 스크립트 파일, 셸
+- [CVE(Common Vulnerabilities and Exposures)](./CVE(Common%20Vulnerabilities%20and%20Exposures)/README.md) : 공개된 취약점마다 붙이는 공통 식별 번호
+- [CVSS(Common Vulnerability Scoring System)](./CVSS(Common%20Vulnerability%20Scoring%20System)/README.md) : 취약점의 심각도를 0.0부터 10.0까지 매기는 기준, KEV와의 차이
+- [제로데이(Zero-day)](./제로데이(Zero-day)/README.md) : 패치가 나오기 전에 이미 공격에 쓰인 취약점, 엔데이
+- [패치(Patch)](./패치(Patch)/README.md) : 배포된 소프트웨어의 결함을 고치는 수정, 고정 버전과 백포트
+- [개념 증명(Proof of Concept)](./개념%20증명(Proof%20of%20Concept)/README.md) : 취약점이 실제로 공격에 쓰일 수 있음을 보여 주는 코드, PoC
+- [범위 밖 쓰기(Out-of-bounds Write)](./범위%20밖%20쓰기(Out-of-bounds%20Write)/README.md) : 확보한 메모리의 끝을 넘어 데이터를 써 버리는 결함
+- [해제 후 사용(Use-After-Free)](./해제%20후%20사용(Use-After-Free)/README.md) : 이미 돌려준 메모리를 계속 쓰는 결함, UAF
+- [서버 측 요청 위조(Server-Side Request Forgery)](./서버%20측%20요청%20위조(Server-Side%20Request%20Forgery)/README.md) : 서버를 시켜 다른 곳, 특히 내부 서비스로 요청을 보내게 만드는 공격, SSRF
+- [웹 방화벽(Web Application Firewall)](./웹%20방화벽(Web%20Application%20Firewall)/README.md) : HTTP 요청을 검사해 공격으로 보이는 요청을 막는 장치, WAF
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 보안 원격 코드 실행 사태 정리(목차와 01~04장)의 먼저 알아둘 용어 확인
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

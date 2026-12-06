@@ -23,5 +23,6 @@ stream은 스트림으로 쓰고 읽는다. 하나뿐인 음절에 강세가 있
 ## 이 용어가 나오는 노트
 - [콘솔 출력](../../JavaScript/콘솔%20출력(console.log%20and%20process.stdout.write)/README.md)은 `process.stdout` 스트림에 쓰는 법을 다룬다
 - [HTTP 버전](../../CS_Basic/WEB/HTTP%20버전(HTTP%20Versions)/README.md)의 스트림과 다중화 절은 HTTP/2의 스트림을 다룬다
+- [Node.js Brotli RCE](../../보안(Security)/원격%20코드%20실행%20사태%20정리(RCE%20Incidents%202025-2026)/02_Node.js%20Brotli%20RCE(Node2Shell)/README.md)는 Brotli 스트리밍 디코더가 들어오는 바이트를 내부 버퍼에 이어 붙이다 범위 밖에 쓴 과정을 다룬다
 
 [용어집 목차](../README.md)

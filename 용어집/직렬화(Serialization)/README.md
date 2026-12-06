@@ -40,5 +40,6 @@ serialization은 시리얼라이제이션으로 읽는다. 강세는 "제이"에
 - [DTO 설계 기준](../../NextJS/DTO%20설계%20기준(DTO%20Strategy)/README.md)은 클래스 인스턴스를 클라이언트 컴포넌트에 넘길 수 없는 이유를 다룬다
 - [SSR과 Hydration](../../Libraries/ReactQuery/SSR과%20Hydration(SSR%20and%20Hydration)/README.md)은 `dehydrate` 한 캐시를 Next.js가 직렬화해 브라우저로 보내는 흐름을 다룬다
 - [CSR과 SSR](../../NextJS/CSR과%20SSR(CSR%20and%20SSR)/README.md)은 서버 컴포넌트의 렌더링 결과를 RSC Payload라는 데이터 형식에 담아 브라우저로 보내는 흐름을 다룬다
+- [리액트 서버 컴포넌트 RCE](../../보안(Security)/원격%20코드%20실행%20사태%20정리(RCE%20Incidents%202025-2026)/01_리액트%20서버%20컴포넌트%20RCE(React2Shell)/README.md)는 RSC 요청을 역직렬화하는 단계에서 코드 실행이 일어난 취약점을, [오라클 PeopleSoft와 EBS](../../보안(Security)/원격%20코드%20실행%20사태%20정리(RCE%20Incidents%202025-2026)/04_오라클%20PeopleSoft와%20EBS(Oracle)/README.md)는 Java `XMLDecoder` 의 안전하지 않은 역직렬화를 다룬다
 
 [용어집 목차](../README.md)
