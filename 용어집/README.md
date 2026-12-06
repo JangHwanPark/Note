@@ -85,6 +85,11 @@
 - [세그먼트(Segment)](./세그먼트(Segment)/README.md) : FSD에서 슬라이스 안을 쓰임별로 나눈 폴더
 - [도메인(Domain)](./도메인(Domain)/README.md) : 프로그램이 다루는 업무 영역, 네트워크의 이름 구역
 - [SaaS(Software as a Service)](./SaaS(Software%20as%20a%20Service)/README.md) : 설치하지 않고 접속해 쓰는 소프트웨어, PaaS와 IaaS
+- [인터페이스(Interface)](./인터페이스(Interface)/README.md) : 서로 다른 두 부분이 맞닿아 무언가를 주고받는 자리, 설계의 정의에 나오는 접점
+- [모노레포(Monorepo)](./모노레포(Monorepo)/README.md) : 여러 앱과 공통 패키지를 저장소 하나에 두는 방식, 폴리레포
+- [저장소(Repository)](./저장소(Repository)/README.md) : 코드와 바뀐 기록이 모이는 곳, 레포
+- [패키지(Package)](./패키지(Package)/README.md) : 관련된 코드를 한 이름과 버전으로 묶은 단위, package.json과 패키지 매니저
+- [워크스페이스(Workspace)](./워크스페이스(Workspace)/README.md) : 한 저장소 안의 여러 패키지를 한 묶음으로 다루는 패키지 매니저 기능, pnpm-workspace.yaml
 
 <br/>
 
@@ -122,6 +127,7 @@
 - [컴포넌트(Component)](./컴포넌트(Component)/README.md) : 화면의 한 부분을 맡는, 다시 쓸 수 있는 UI 조각
 - [상태(State)](./상태(State)/README.md) : 컴포넌트가 기억하고 있다가 바뀌면 화면을 다시 그리게 하는 값, useState
 - [렌더링(Rendering)](./렌더링(Rendering)/README.md) : React가 컴포넌트를 불러 화면에 보일 모습을 계산하는 일, 리렌더링과 커밋
+- [하이드레이션(Hydration)](./하이드레이션(Hydration)/README.md) : 서버가 만든 HTML에 JavaScript를 연결해 움직이는 화면으로 만드는 일, React Query의 하이드레이션과의 차이
 - [훅(Hook)](./훅(Hook)/README.md) : 함수 컴포넌트가 React 기능을 가져다 쓰게 해 주는 use로 시작하는 함수, 커스텀 훅과 훅의 규칙
 - [의존성 배열(Dependency Array)](./의존성%20배열(Dependency%20Array)/README.md) : 훅이 안에서 쓰는 값을 적어 두고 지난번과 비교하는 배열, Object.is 비교
 
@@ -180,5 +186,5 @@
 <br/>
 
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 B 그룹(일부만 정리된 노트) 확인: CS_Basic 설계, Architecture 모노레포, NextJS CSR과 SSR, 보안 원격 코드 실행 사태 정리(목차와 01~04장)
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 보안 원격 코드 실행 사태 정리(목차와 01~04장)의 먼저 알아둘 용어 확인
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

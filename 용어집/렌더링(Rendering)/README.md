@@ -39,5 +39,6 @@ render는 렌더, rendering은 렌더링으로 쓰고 읽는다. 강세는 첫 �
 - [배열 상태 다루기](../../React/배열%20상태%20다루기(Array%20State)/README.md)는 같은 배열을 넘기면 React가 렌더링을 건너뛰는 이유를 다룬다
 - [컴포넌트 패턴](../../React/컴포넌트%20패턴(Component%20Patterns)/README.md)의 렌더 프롭 절은 render의 사전적 의미를 다룬다
 - [여러 요소에 ref 연결하기](../../React/여러%20요소에%20ref%20연결하기(Refs%20for%20Multiple%20Elements)/README.md)는 렌더링할 때마다 ref 콜백이 새 함수로 만들어질 때 일어나는 일을 다룬다
+- [CSR과 SSR](../../NextJS/CSR과%20SSR(CSR%20and%20SSR)/README.md)은 Next.js App Router에서 어떤 컴포넌트가 서버와 브라우저 중 어디서 렌더링되는지, 정적 렌더링과 동적 렌더링을 다룬다
 
 [용어집 목차](../README.md)

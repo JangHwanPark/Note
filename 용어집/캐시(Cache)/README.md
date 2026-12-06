@@ -38,5 +38,7 @@ cache는 캐시로 쓰고 읽는다. 돈을 뜻하는 cash와 소리가 같다(�
 - [TanStack Query 첫 기여 회고](../../OpenSource/TanStack%20Query/README.md)는 컴포넌트 안에서 `new QueryClient()` 를 만들면 렌더링마다 캐시가 사라지는 문제를 다룬다
 - [캐싱](../../CS_Basic/캐싱(Caching)/README.md)은 캐시의 일반 개념과 메모리 계층을 다룬다
 - [HTTP 캐시](../../CS_Basic/WEB/HTTP%20캐시(HTTP%20Caching)/README.md)는 브라우저와 CDN이 응답을 저장하는 규칙을 다룬다
+- [CSR과 SSR](../../NextJS/CSR과%20SSR(CSR%20and%20SSR)/README.md)은 정적 렌더링 결과를 `revalidate` 주기로 다시 만드는 방식과, `fetch` 에 `cache: 'no-store'` 를 주면 동적 렌더링이 되는 점을 다룬다
+- [모노레포](../../Architecture/모노레포(Monorepo)/README.md)는 빌드 결과를 캐시해 바뀌지 않은 패키지를 다시 빌드하지 않는 Turborepo를 다룬다
 
 [용어집 목차](../README.md)
