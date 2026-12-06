@@ -119,6 +119,18 @@
 
 <br/>
 
+## 쿠버네티스
+- [쿠버네티스(Kubernetes)](./쿠버네티스(Kubernetes)/README.md) : 컨테이너 애플리케이션의 배포와 운영을 자동으로 관리하는 도구, 키잡이라는 뜻의 그리스어, K8s
+- [컨테이너(Container)](./컨테이너(Container)/README.md) : 애플리케이션과 실행에 필요한 것을 한 덩어리로 묶은 실행 단위
+- [클러스터(Cluster)](./클러스터(Cluster)/README.md) : 여러 컴퓨터를 한데 묶어 하나처럼 쓰는 무리
+- [노드(Node)](./노드(Node)/README.md) : 클러스터에 속한 컴퓨터 한 대, 워커 노드
+- [파드(Pod)](./파드(Pod)/README.md) : 쿠버네티스가 배포하는 가장 작은 단위, 컨테이너 하나 이상을 묶은 것
+- [컨트롤 플레인(Control Plane)](./컨트롤%20플레인(Control%20Plane)/README.md) : 클러스터의 상태를 저장하고 무엇을 어디에 띄울지 결정하는 관리 계층
+- [스케줄러(Scheduler)](./스케줄러(Scheduler)/README.md) : 할 일을 맡을 자리를 정하는 부분, kube-scheduler와 운영체제 스케줄러
+- [컨트롤러(Controller)](./컨트롤러(Controller)/README.md) : 원하는 상태와 실제 상태를 견주어 맞추는 제어 루프, kube-controller-manager
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 K8S, OpenSource, Python, React, 게임 디자인, 프론트엔드 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 OpenSource, Python, React, 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
