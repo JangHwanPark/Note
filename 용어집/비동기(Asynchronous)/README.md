@@ -23,5 +23,6 @@ asynchronous는 에이싱크러너스로 읽는다. 강세는 "싱"에 둔다(�
 ## 이 용어가 나오는 노트
 - [비동기 코드 테스트](../../Libraries/Jest/03_비동기%20코드%20테스트(Async%20Testing)/README.md)는 콜백, 프로미스, async/await로 기다리는 법을 다룬다
 - [프로미스](../../JavaScript/프로미스(Promise)/README.md)
+- [TanStack Query 첫 기여 회고](../../OpenSource/TanStack%20Query/README.md)는 비동기 서버 컴포넌트 안에서 `new QueryClient()` 를 만드는 경우를 ESLint 룰 테스트로 다룬다
 
 [용어집 목차](../README.md)

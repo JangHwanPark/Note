@@ -9,6 +9,9 @@
 - [테스트 케이스(Test Case)](./테스트%20케이스(Test%20Case)/README.md) : 무엇을 확인할지 하나의 경우로 정해 적은 것
 - [살충제 역설(Pesticide Paradox)](./살충제%20역설(Pesticide%20Paradox)/README.md) : 같은 TC만 반복하면 새 결함을 못 찾게 되는 현상
 - [시드(Seed)](./시드(Seed)/README.md) : 테스트 전에 DB에 미리 깔아 두는 예시 데이터
+- [커버리지(Coverage)](./커버리지(Coverage)/README.md) : 테스트가 코드의 얼마만큼을 실행했는지 나타낸 비율, 구문과 분기 커버리지
+- [회귀(Regression)](./회귀(Regression)/README.md) : 잘 되던 기능이 변경 뒤에 안 되게 되는 것, 회귀 테스트
+- [거짓 음성(False Negative)](./거짓%20음성(False%20Negative)/README.md) : 문제가 있는데 검사가 문제없다고 판정하는 것, 거짓 양성과의 차이
 
 <br/>
 
@@ -131,6 +134,15 @@
 
 <br/>
 
+## 오픈 소스 기여
+- [오픈 소스(Open Source)](./오픈%20소스(Open%20Source)/README.md) : 소스 코드를 누구나 보고 고치고 나눠 쓸 수 있게 허락하는 라이선스와 함께 공개한 소프트웨어, 자유 소프트웨어와의 차이
+- [이슈(Issue)](./이슈(Issue)/README.md) : 버그, 요청, 할 일을 하나씩 글로 남겨 추적하는 기록
+- [풀 리퀘스트(Pull Request)](./풀%20리퀘스트(Pull%20Request)/README.md) : 고친 코드를 원본 저장소에 합쳐 달라는 요청, PR
+- [머지(Merge)](./머지(Merge)/README.md) : 갈라져 작업한 변경 기록을 하나로 합치는 일, git merge와 충돌(Conflict)
+- [메인테이너(Maintainer)](./메인테이너(Maintainer)/README.md) : 오픈 소스 프로젝트를 맡아 이슈와 PR을 살피고 머지를 정하는 사람
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 OpenSource, Python, React, 게임 디자인, 프론트엔드 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 Python, React, 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
