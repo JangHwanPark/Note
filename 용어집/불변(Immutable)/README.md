@@ -3,7 +3,7 @@
 - 자바스크립트에서 문자열, 숫자 같은 원시 값은 불변이다. 그래서 문자열을 바꾼다는 것은 언제나 새 문자열을 만든다는 뜻이다
 
 ### 불변 (Immutable)
-사전적 의미는 변하지 않음이다. 라틴어 immutabilis에서 왔고, in-(아님)과 mutabilis(변할 수 있는)가 합쳐진 말이다. mutabilis는 mutare(바꾸다)에서 나왔다(Merriam-Webster immutable). 돌연변이(mutation)도 mutare와 같은 뿌리로 알려져 있다(확인 필요).
+사전적 의미는 변하지 않음이다. 라틴어 immutabilis에서 왔고, in-(아님)과 mutabilis(변할 수 있는)가 합쳐진 말이다. mutabilis는 mutare(바꾸다)에서 나왔다(Merriam-Webster immutable). 돌연변이(mutation)도 mutare에서 나왔다(Online Etymology Dictionary mutation).
 
 공학적으로는 만들어진 뒤 내용을 고칠 수 없는 값을 말한다. 인쇄된 책과 같다. 오타를 고치려면 그 쪽에 덧칠하는 게 아니라 고친 판을 새로 찍는다.
 

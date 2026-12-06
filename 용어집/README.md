@@ -106,6 +106,19 @@
 
 <br/>
 
+## Next.js와 React
+- [캐시(Cache)](./캐시(Cache)/README.md) : 한 번 가져온 데이터의 사본을 보관해 두고 다시 쓰는 저장소, Next.js 데이터 캐시와 React Query 캐시
+- [재검증(Revalidation)](./재검증(Revalidation)/README.md) : 캐시에 둔 데이터가 아직 써도 되는지 다시 확인하는 일, revalidate와 무효화
+- [스테일(Stale)](./스테일(Stale)/README.md) : 캐시의 데이터가 오래되어 그대로 믿기 전에 새로 확인해야 하는 상태, staleTime
+- [프리페치(Prefetch)](./프리페치(Prefetch)/README.md) : 필요해지기 전에 데이터를 미리 가져와 두는 일, 브라우저와 서버에서 쓰는 prefetchQuery와 Link
+- [뮤테이션(Mutation)](./뮤테이션(Mutation)/README.md) : 서버의 데이터를 바꾸는 요청, useMutation
+- [레이아웃(Layout)](./레이아웃(Layout)/README.md) : 여러 페이지가 함께 쓰는 화면 틀, App Router의 layout.tsx
+- [프롭스(Props)](./프롭스(Props)/README.md) : 부모 컴포넌트가 자식 컴포넌트에게 넘겨 주는 값
+- [라우트(Route)](./라우트(Route)/README.md) : URL 경로와 그 경로에 보여 줄 화면의 짝, 파일 기반 라우팅
+- [직렬화(Serialization)](./직렬화(Serialization)/README.md) : 객체를 한 줄의 문자열이나 바이트로 바꾸는 일
+
+<br/>
+
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 NextJS, K8S, OpenSource, Python, React, 게임 디자인, 프론트엔드 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 K8S, OpenSource, Python, React, 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기
