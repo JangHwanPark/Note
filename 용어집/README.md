@@ -119,6 +119,11 @@
 - [프롭스(Props)](./프롭스(Props)/README.md) : 부모 컴포넌트가 자식 컴포넌트에게 넘겨 주는 값
 - [라우트(Route)](./라우트(Route)/README.md) : URL 경로와 그 경로에 보여 줄 화면의 짝, 파일 기반 라우팅
 - [직렬화(Serialization)](./직렬화(Serialization)/README.md) : 객체를 한 줄의 문자열이나 바이트로 바꾸는 일
+- [컴포넌트(Component)](./컴포넌트(Component)/README.md) : 화면의 한 부분을 맡는, 다시 쓸 수 있는 UI 조각
+- [상태(State)](./상태(State)/README.md) : 컴포넌트가 기억하고 있다가 바뀌면 화면을 다시 그리게 하는 값, useState
+- [렌더링(Rendering)](./렌더링(Rendering)/README.md) : React가 컴포넌트를 불러 화면에 보일 모습을 계산하는 일, 리렌더링과 커밋
+- [훅(Hook)](./훅(Hook)/README.md) : 함수 컴포넌트가 React 기능을 가져다 쓰게 해 주는 use로 시작하는 함수, 커스텀 훅과 훅의 규칙
+- [의존성 배열(Dependency Array)](./의존성%20배열(Dependency%20Array)/README.md) : 훅이 안에서 쓰는 값을 적어 두고 지난번과 비교하는 배열, Object.is 비교
 
 <br/>
 
@@ -150,10 +155,10 @@
 - [형 변환(Type Conversion)](./형%20변환(Type%20Conversion)/README.md) : 값의 자료형을 다른 자료형으로 바꾸는 것, 명시적 변환과 암묵적 변환
 - [포맷 문자열(f-string)](./포맷%20문자열(f-string)/README.md) : 문자열 안에 변수나 식의 값을 끼워 넣어 만드는 문자열
 - [객체(Object)](./객체(Object)/README.md) : 데이터와 그 데이터를 다루는 동작을 함께 가진 하나의 값, 클래스와 인스턴스
-- [동일성(Identity)](./동일성(Identity)/README.md) : 두 이름이 같은 객체 하나를 가리키는지, is와 ==, id()
+- [동일성(Identity)](./동일성(Identity)/README.md) : 두 이름이 같은 객체 하나를 가리키는지, is와 ==, id(), Object.is (자바스크립트, React 포함)
 
 <br/>
 
 ## 더 볼 것 (TODO)
-- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 React, 게임 디자인, 프론트엔드 순
+- 용어정리가 없는 노트의 용어를 폴더별로 이어서 모으기. 다음은 게임 디자인, 프론트엔드 순
 - 시드(Seed) 항목을 다른 항목과 같은 형식(사전적 의미, 공학적 의미, 읽는 법)으로 다시 쓰기

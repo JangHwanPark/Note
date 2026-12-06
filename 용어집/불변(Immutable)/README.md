@@ -47,5 +47,6 @@ immutable은 이뮤터블로 읽는다. 강세는 둘째 음절 "뮤"에 둔다(
 - [알고리즘 문자열](../../Algorithm/문자열(String)/README.md)의 불변 절
 - [배열](../../JavaScript/배열(Array)/README.md)의 원본 배열이 바뀐다 절은 가변인 배열의 경우를 다룬다
 - [가변과 불변 자료형](../../Python/16_가변과%20불변%20자료형(Mutable%20and%20Immutable)/README.md)은 파이썬의 가변, 불변 자료형과 얕은 복사, 깊은 복사를 다룬다
+- [배열 상태 다루기](../../React/배열%20상태%20다루기(Array%20State)/README.md)의 불변성 절은 React 상태를 고치지 않고 새 배열로 바꾸는 이유를 다룬다
 
 [용어집 목차](../README.md)

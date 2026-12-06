@@ -40,5 +40,7 @@ props는 프롭스로 쓰고 읽는다. 미국식으로는 o를 "아"에 가깝�
 - [CSR과 SSR](../../NextJS/CSR과%20SSR(CSR%20and%20SSR)/README.md)은 서버 컴포넌트를 `children` 같은 props로 받아 끼우면 서버 컴포넌트로 남는다는 점을 다룬다
 - [DTO 설계 기준](../../NextJS/DTO%20설계%20기준(DTO%20Strategy)/README.md)은 클라이언트 컴포넌트로 넘기는 props에 클래스 인스턴스를 쓸 수 없는 이유를 다룬다
 - [컴포넌트 패턴](../../React/컴포넌트%20패턴(Component%20Patterns)/README.md)은 props만 받아 화면을 그리는 컴포넌트를 다룬다
+- [useMemo와 useCallback](../../React/useMemo와%20useCallback(useMemo%20and%20useCallback)/README.md)은 props가 지난번과 같을 때 렌더링을 건너뛰는 `memo` 와, 함수 props를 `useCallback` 으로 유지하는 방법을 다룬다
+- [배열 상태 다루기](../../React/배열%20상태%20다루기(Array%20State)/README.md)는 상태 변경 함수를 props로 넘길 때의 타입을 다룬다
 
 [용어집 목차](../README.md)

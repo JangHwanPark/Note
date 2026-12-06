@@ -25,5 +25,7 @@ callback은 콜백으로 쓰고 읽는다. 강세는 첫 음절 "콜"에 둔다(
 - [ScrollTrigger 기본](../../Libraries/GSAP/09_ScrollTrigger%20기본(ScrollTrigger%20Basics)/README.md)의 콜백과 진행 상태 절은 `onUpdate`, `onToggle` 과 `self` 를 다룬다
 - [비동기 코드 테스트](../../Libraries/Jest/03_비동기%20코드%20테스트(Async%20Testing)/README.md)의 콜백을 사용한 테스트 절
 - [프로미스](../../JavaScript/프로미스(Promise)/README.md)의 콜백 헬 절
+- [여러 요소에 ref 연결하기](../../React/여러%20요소에%20ref%20연결하기(Refs%20for%20Multiple%20Elements)/README.md)는 요소가 화면에 붙고 떨어질 때 React가 불러 주는 ref 콜백을 다룬다
+- [useMemo와 useCallback](../../React/useMemo와%20useCallback(useMemo%20and%20useCallback)/README.md)은 props로 넘기는 콜백을 같은 함수로 유지하는 `useCallback` 을 다룬다
 
 [용어집 목차](../README.md)
