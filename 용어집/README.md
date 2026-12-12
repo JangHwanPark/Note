@@ -171,6 +171,7 @@
 - [플레이어 유형(Player Types)](./플레이어%20유형(Player%20Types)/README.md) : 같은 게임을 다르게 즐기는 사람들을 나눈 분류, 바틀의 네 유형
 - [메커닉스(Mechanics)](./메커닉스(Mechanics)/README.md) : 게임의 규칙과 부품, MDA에서 디자이너가 직접 정하는 층
 - [에스테틱스(Aesthetics)](./에스테틱스(Aesthetics)/README.md) : 플레이어에게 일어나기를 바라는 감정 반응, MDA의 여덟 가지 재미
+- [인터서버(Inter-server)](./인터서버(Inter-server)/README.md) : 서로 다른 서버 사이에 걸친 일, 서버 간 통신과 여러 서버 유저가 모이는 게임 콘텐츠(인섭)
 
 <br/>
 
