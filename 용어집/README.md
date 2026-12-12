@@ -196,6 +196,22 @@
 
 <br/>
 
+## 개발 프로세스
+- [스프린트(Sprint)](./개발%20프로세스(Development%20Process)/스프린트(Sprint)/README.md) : 길이를 정해 되풀이하는 짧은 개발 주기, 계획부터 회고까지 한 주기
+- [백로그(Backlog)](./개발%20프로세스(Development%20Process)/백로그(Backlog)/README.md) : 앞으로 할 일을 우선순위대로 늘어놓은 목록, 제품 백로그와 스프린트 백로그
+- [칸반(Kanban)](./개발%20프로세스(Development%20Process)/칸반(Kanban)/README.md) : 할 일을 카드로 만들어 단계별 칸에서 옮기며 흐름을 보는 방식, 진행 중 작업 제한
+- [데일리 스크럼(Daily Scrum)](./개발%20프로세스(Development%20Process)/데일리%20스크럼(Daily%20Scrum)/README.md) : 매일 15분 안에 진행 상황과 막힌 점을 맞추는 짧은 회의, 스탠드업
+- [회고(Retrospective)](./개발%20프로세스(Development%20Process)/회고(Retrospective)/README.md) : 일한 방식을 돌아보고 다음에 바꿀 점을 정하는 회의, 리뷰와 포스트모템과의 차이
+- [CI-CD(Continuous Integration and Continuous Delivery)](./개발%20프로세스(Development%20Process)/CI-CD(Continuous%20Integration%20and%20Continuous%20Delivery)/README.md) : 자주 합치고 자동으로 빌드, 테스트, 배포하는 흐름 CI/CD, 지속적 전달과 지속적 배포
+- [코드 프리즈(Code Freeze)](./개발%20프로세스(Development%20Process)/코드%20프리즈(Code%20Freeze)/README.md) : 출시 전 꼭 필요한 버그 수정 말고는 코드 변경을 받지 않는 단계, 기능 동결과의 차이
+- [핫픽스(Hotfix)](./개발%20프로세스(Development%20Process)/핫픽스(Hotfix)/README.md) : 운영 중 급한 문제를 정기 배포를 기다리지 않고 바로 고쳐 내보내는 긴급 수정
+- [롤백(Rollback)](./개발%20프로세스(Development%20Process)/롤백(Rollback)/README.md) : 문제가 난 새 버전 대신 이전 정상 버전으로 되돌리는 일, 롤 포워드와 DB 변경 주의점
+- [카나리 배포(Canary Deployment)](./개발%20프로세스(Development%20Process)/카나리%20배포(Canary%20Deployment)/README.md) : 새 버전을 일부 사용자에게 먼저 내보내고 비율을 늘려 가는 배포, 롤링과 블루-그린과의 비교
+- [스테이징(Staging)](./개발%20프로세스(Development%20Process)/스테이징(Staging)/README.md) : 운영과 똑같이 꾸며 운영 직전 마지막 확인을 하는 환경, 개발, QA, 운영 환경과의 차이
+- [DoD(Definition of Done)](./개발%20프로세스(Development%20Process)/DoD(Definition%20of%20Done)/README.md) : 일이 끝났다고 말하려면 채워야 할 팀 공통 기준, 인수 조건과 DoR과의 차이
+
+<br/>
+
 ## 협업과 오픈 소스
 - [오픈 소스(Open Source)](./협업과%20오픈%20소스(Collaboration%20and%20Open%20Source)/오픈%20소스(Open%20Source)/README.md) : 소스 코드를 누구나 보고 고치고 나눠 쓸 수 있게 허락하는 라이선스와 함께 공개한 소프트웨어, 자유 소프트웨어와의 차이
 - [이슈(Issue)](./협업과%20오픈%20소스(Collaboration%20and%20Open%20Source)/이슈(Issue)/README.md) : 버그, 요청, 할 일을 하나씩 글로 남겨 추적하는 기록
