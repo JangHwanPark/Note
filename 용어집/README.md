@@ -180,6 +180,22 @@
 
 <br/>
 
+## 프로젝트 관리
+- [킥오프(Kickoff)](./프로젝트%20관리(Project%20Management)/킥오프(Kickoff)/README.md) : 프로젝트를 시작하며 관련된 사람이 모두 모여 목표, 범위, 일정, 역할을 맞추는 첫 회의
+- [WBS(Work Breakdown Structure)](./프로젝트%20관리(Project%20Management)/WBS(Work%20Breakdown%20Structure)/README.md) : 해야 할 일 전체를 작은 단위로 쪼개 나무 모양으로 정리한 것, 작업 패키지와 100% 규칙
+- [간트 차트(Gantt Chart)](./프로젝트%20관리(Project%20Management)/간트%20차트(Gantt%20Chart)/README.md) : 작업마다 시작일과 종료일을 가로 막대로 그린 일정표
+- [마일스톤(Milestone)](./프로젝트%20관리(Project%20Management)/마일스톤(Milestone)/README.md) : 프로젝트 중간에 반드시 지나야 하는 중요한 시점, 길이가 없는 이정표
+- [의존성(Dependency)](./프로젝트%20관리(Project%20Management)/의존성(Dependency)/README.md) : 앞 작업의 결과가 있어야 뒤 작업을 할 수 있는 관계, 네 가지 종류와 주 경로
+- [버퍼(Buffer)](./프로젝트%20관리(Project%20Management)/버퍼(Buffer)/README.md) : 예상하지 못한 지연에 대비해 남겨 두는 여유 시간
+- [맨먼스(Man-Month)](./프로젝트%20관리(Project%20Management)/맨먼스(Man-Month)/README.md) : 한 사람이 한 달 하는 일의 양을 1로 잡는 작업량 단위 M/M, 브룩스의 법칙
+- [스토리 포인트(Story Point)](./프로젝트%20관리(Project%20Management)/스토리%20포인트(Story%20Point)/README.md) : 할 일의 크기를 시간이 아니라 상대 점수로 매기는 애자일 추정 단위, 속도와 플래닝 포커
+- [ETA(Estimated Time of Arrival)](./프로젝트%20관리(Project%20Management)/ETA(Estimated%20Time%20of%20Arrival)/README.md) : 작업이 끝날 것으로 예상하는 시점, 마감일과의 차이
+- [UAT(User Acceptance Testing)](./프로젝트%20관리(Project%20Management)/UAT(User%20Acceptance%20Testing)/README.md) : 출시 전에 실제 사용자나 발주한 쪽이 직접 써 보고 넘겨받을지 판단하는 사용자 인수 테스트, 인수 테스트 단계
+- [릴리스 컷오프(Release Cutoff)](./프로젝트%20관리(Project%20Management)/릴리스%20컷오프(Release%20Cutoff)/README.md) : 이번 출시에 넣을 변경을 받는 마지막 시점, 기능 동결과 코드 동결
+- [고 라이브(Go-live)](./프로젝트%20관리(Project%20Management)/고%20라이브(Go-live)/README.md) : 새 시스템을 운영 환경에 올려 실제 사용자가 쓰기 시작하는 시점, 전환과 하이퍼케어
+
+<br/>
+
 ## 협업과 오픈 소스
 - [오픈 소스(Open Source)](./협업과%20오픈%20소스(Collaboration%20and%20Open%20Source)/오픈%20소스(Open%20Source)/README.md) : 소스 코드를 누구나 보고 고치고 나눠 쓸 수 있게 허락하는 라이선스와 함께 공개한 소프트웨어, 자유 소프트웨어와의 차이
 - [이슈(Issue)](./협업과%20오픈%20소스(Collaboration%20and%20Open%20Source)/이슈(Issue)/README.md) : 버그, 요청, 할 일을 하나씩 글로 남겨 추적하는 기록
