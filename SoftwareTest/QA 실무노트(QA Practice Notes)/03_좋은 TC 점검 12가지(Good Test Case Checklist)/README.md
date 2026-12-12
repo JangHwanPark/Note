@@ -109,4 +109,4 @@ TC마다 중요도를 표시해, 시간이 모자랄 때 무엇부터 수행할�
 
 <br/>
 
-[목차](../README.md) | [이전 장: 개발 프로세스 용어](../02_개발%20프로세스%20용어(Development%20Process%20Terms)/README.md)
+[목차](../README.md) | [이전 장: 개발 프로세스 용어](../02_개발%20프로세스%20용어(Development%20Process%20Terms)/README.md) | [다음 장: 네트워크 용어](../04_네트워크%20용어(Network%20Terms)/README.md)

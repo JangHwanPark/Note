@@ -16,7 +16,7 @@
 - [Playwright](./Playwright) : Playwright 실행 명령어, POM, 인증 상태 저장, test/expect/page API 레퍼런스
 - [JMeter 부하 테스트](./JMeter%20부하%20테스트(JMeter%20Load%20Testing)) : 부하 테스트의 목적과 종류, Thread Group과 Ramp-Up, 요소의 적용 범위, CLI 실행
 - [API 테스트 체크리스트](./API%20테스트%20체크리스트(API%20Test%20Checklist)) : RFC 9110 기준 메서드별 검증 포인트와 Postman 예시, 연습용 API가 표준과 다른 곳
-- [QA 실무노트](./QA%20실무노트(QA%20Practice%20Notes)/README.md) : 일정 회의에서 듣는 IT 일정 용어 12개, 스프린트와 배포에서 듣는 개발 프로세스 용어 12개, 테스트 케이스를 쓰고 나서 확인할 좋은 TC 점검 12가지
+- [QA 실무노트](./QA%20실무노트(QA%20Practice%20Notes)/README.md) : 일정 회의에서 듣는 IT 일정 용어 12개, 스프린트와 배포에서 듣는 개발 프로세스 용어 12개, 테스트 케이스를 쓰고 나서 확인할 좋은 TC 점검 12가지, 개발자 도구와 버그 리포트에서 만나는 네트워크 용어 12개
 - [로그인 인증 테스트](./로그인%20인증%20테스트(Login%20and%20Authentication%20Testing)/README.md) : 로그인 인증 방식 12가지와 방식별 확인 포인트, 인증과 인가, 인증 요소와 다중 인증, 실패와 만료 경로를 먼저 보는 이유
 
 <br/>
