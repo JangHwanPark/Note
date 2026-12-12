@@ -37,4 +37,4 @@
 
 <br/>
 
-[목차](../README.md) | [이전 장: 좋은 TC 점검 12가지](../03_좋은%20TC%20점검%2012가지(Good%20Test%20Case%20Checklist)/README.md)
+[목차](../README.md) | [이전 장: 좋은 TC 점검 12가지](../03_좋은%20TC%20점검%2012가지(Good%20Test%20Case%20Checklist)/README.md) | [다음 장: 온보딩 12가지](../05_온보딩%2012가지(Onboarding%20Checklist)/README.md)
