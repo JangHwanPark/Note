@@ -181,34 +181,38 @@
 <br/>
 
 ## 프로젝트 관리
-- [킥오프(Kickoff)](./프로젝트%20관리(Project%20Management)/킥오프(Kickoff)/README.md) : 프로젝트를 시작하며 관련된 사람이 모두 모여 목표, 범위, 일정, 역할을 맞추는 첫 회의
-- [WBS(Work Breakdown Structure)](./프로젝트%20관리(Project%20Management)/WBS(Work%20Breakdown%20Structure)/README.md) : 해야 할 일 전체를 작은 단위로 쪼개 나무 모양으로 정리한 것, 작업 패키지와 100% 규칙
-- [간트 차트(Gantt Chart)](./프로젝트%20관리(Project%20Management)/간트%20차트(Gantt%20Chart)/README.md) : 작업마다 시작일과 종료일을 가로 막대로 그린 일정표
-- [마일스톤(Milestone)](./프로젝트%20관리(Project%20Management)/마일스톤(Milestone)/README.md) : 프로젝트 중간에 반드시 지나야 하는 중요한 시점, 길이가 없는 이정표
-- [의존성(Dependency)](./프로젝트%20관리(Project%20Management)/의존성(Dependency)/README.md) : 앞 작업의 결과가 있어야 뒤 작업을 할 수 있는 관계, 네 가지 종류와 주 경로
-- [버퍼(Buffer)](./프로젝트%20관리(Project%20Management)/버퍼(Buffer)/README.md) : 예상하지 못한 지연에 대비해 남겨 두는 여유 시간
-- [맨먼스(Man-Month)](./프로젝트%20관리(Project%20Management)/맨먼스(Man-Month)/README.md) : 한 사람이 한 달 하는 일의 양을 1로 잡는 작업량 단위 M/M, 브룩스의 법칙
-- [스토리 포인트(Story Point)](./프로젝트%20관리(Project%20Management)/스토리%20포인트(Story%20Point)/README.md) : 할 일의 크기를 시간이 아니라 상대 점수로 매기는 애자일 추정 단위, 속도와 플래닝 포커
-- [ETA(Estimated Time of Arrival)](./프로젝트%20관리(Project%20Management)/ETA(Estimated%20Time%20of%20Arrival)/README.md) : 작업이 끝날 것으로 예상하는 시점, 마감일과의 차이
-- [UAT(User Acceptance Testing)](./프로젝트%20관리(Project%20Management)/UAT(User%20Acceptance%20Testing)/README.md) : 출시 전에 실제 사용자나 발주한 쪽이 직접 써 보고 넘겨받을지 판단하는 사용자 인수 테스트, 인수 테스트 단계
-- [릴리스 컷오프(Release Cutoff)](./프로젝트%20관리(Project%20Management)/릴리스%20컷오프(Release%20Cutoff)/README.md) : 이번 출시에 넣을 변경을 받는 마지막 시점, 기능 동결과 코드 동결
-- [고 라이브(Go-live)](./프로젝트%20관리(Project%20Management)/고%20라이브(Go-live)/README.md) : 새 시스템을 운영 환경에 올려 실제 사용자가 쓰기 시작하는 시점, 전환과 하이퍼케어
+이 섹션의 항목은 [QA 실무노트](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/README.md)의 01장 IT 일정 용어에 있다.
+
+- [킥오프(Kickoff)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/킥오프(Kickoff)/README.md) : 프로젝트를 시작하며 관련된 사람이 모두 모여 목표, 범위, 일정, 역할을 맞추는 첫 회의
+- [WBS(Work Breakdown Structure)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/WBS(Work%20Breakdown%20Structure)/README.md) : 해야 할 일 전체를 작은 단위로 쪼개 나무 모양으로 정리한 것, 작업 패키지와 100% 규칙
+- [간트 차트(Gantt Chart)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/간트%20차트(Gantt%20Chart)/README.md) : 작업마다 시작일과 종료일을 가로 막대로 그린 일정표
+- [마일스톤(Milestone)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/마일스톤(Milestone)/README.md) : 프로젝트 중간에 반드시 지나야 하는 중요한 시점, 길이가 없는 이정표
+- [의존성(Dependency)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/의존성(Dependency)/README.md) : 앞 작업의 결과가 있어야 뒤 작업을 할 수 있는 관계, 네 가지 종류와 주 경로
+- [버퍼(Buffer)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/버퍼(Buffer)/README.md) : 예상하지 못한 지연에 대비해 남겨 두는 여유 시간
+- [맨먼스(Man-Month)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/맨먼스(Man-Month)/README.md) : 한 사람이 한 달 하는 일의 양을 1로 잡는 작업량 단위 M/M, 브룩스의 법칙
+- [스토리 포인트(Story Point)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/스토리%20포인트(Story%20Point)/README.md) : 할 일의 크기를 시간이 아니라 상대 점수로 매기는 애자일 추정 단위, 속도와 플래닝 포커
+- [ETA(Estimated Time of Arrival)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/ETA(Estimated%20Time%20of%20Arrival)/README.md) : 작업이 끝날 것으로 예상하는 시점, 마감일과의 차이
+- [UAT(User Acceptance Testing)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/UAT(User%20Acceptance%20Testing)/README.md) : 출시 전에 실제 사용자나 발주한 쪽이 직접 써 보고 넘겨받을지 판단하는 사용자 인수 테스트, 인수 테스트 단계
+- [릴리스 컷오프(Release Cutoff)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/릴리스%20컷오프(Release%20Cutoff)/README.md) : 이번 출시에 넣을 변경을 받는 마지막 시점, 기능 동결과 코드 동결
+- [고 라이브(Go-live)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/01_IT%20일정%20용어(IT%20Schedule%20Terms)/고%20라이브(Go-live)/README.md) : 새 시스템을 운영 환경에 올려 실제 사용자가 쓰기 시작하는 시점, 전환과 하이퍼케어
 
 <br/>
 
 ## 개발 프로세스
-- [스프린트(Sprint)](./개발%20프로세스(Development%20Process)/스프린트(Sprint)/README.md) : 길이를 정해 되풀이하는 짧은 개발 주기, 계획부터 회고까지 한 주기
-- [백로그(Backlog)](./개발%20프로세스(Development%20Process)/백로그(Backlog)/README.md) : 앞으로 할 일을 우선순위대로 늘어놓은 목록, 제품 백로그와 스프린트 백로그
-- [칸반(Kanban)](./개발%20프로세스(Development%20Process)/칸반(Kanban)/README.md) : 할 일을 카드로 만들어 단계별 칸에서 옮기며 흐름을 보는 방식, 진행 중 작업 제한
-- [데일리 스크럼(Daily Scrum)](./개발%20프로세스(Development%20Process)/데일리%20스크럼(Daily%20Scrum)/README.md) : 매일 15분 안에 진행 상황과 막힌 점을 맞추는 짧은 회의, 스탠드업
-- [회고(Retrospective)](./개발%20프로세스(Development%20Process)/회고(Retrospective)/README.md) : 일한 방식을 돌아보고 다음에 바꿀 점을 정하는 회의, 리뷰와 포스트모템과의 차이
-- [CI-CD(Continuous Integration and Continuous Delivery)](./개발%20프로세스(Development%20Process)/CI-CD(Continuous%20Integration%20and%20Continuous%20Delivery)/README.md) : 자주 합치고 자동으로 빌드, 테스트, 배포하는 흐름 CI/CD, 지속적 전달과 지속적 배포
-- [코드 프리즈(Code Freeze)](./개발%20프로세스(Development%20Process)/코드%20프리즈(Code%20Freeze)/README.md) : 출시 전 꼭 필요한 버그 수정 말고는 코드 변경을 받지 않는 단계, 기능 동결과의 차이
-- [핫픽스(Hotfix)](./개발%20프로세스(Development%20Process)/핫픽스(Hotfix)/README.md) : 운영 중 급한 문제를 정기 배포를 기다리지 않고 바로 고쳐 내보내는 긴급 수정
-- [롤백(Rollback)](./개발%20프로세스(Development%20Process)/롤백(Rollback)/README.md) : 문제가 난 새 버전 대신 이전 정상 버전으로 되돌리는 일, 롤 포워드와 DB 변경 주의점
-- [카나리 배포(Canary Deployment)](./개발%20프로세스(Development%20Process)/카나리%20배포(Canary%20Deployment)/README.md) : 새 버전을 일부 사용자에게 먼저 내보내고 비율을 늘려 가는 배포, 롤링과 블루-그린과의 비교
-- [스테이징(Staging)](./개발%20프로세스(Development%20Process)/스테이징(Staging)/README.md) : 운영과 똑같이 꾸며 운영 직전 마지막 확인을 하는 환경, 개발, QA, 운영 환경과의 차이
-- [DoD(Definition of Done)](./개발%20프로세스(Development%20Process)/DoD(Definition%20of%20Done)/README.md) : 일이 끝났다고 말하려면 채워야 할 팀 공통 기준, 인수 조건과 DoR과의 차이
+이 섹션의 항목은 [QA 실무노트](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/README.md)의 02장 개발 프로세스 용어에 있다.
+
+- [스프린트(Sprint)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/스프린트(Sprint)/README.md) : 길이를 정해 되풀이하는 짧은 개발 주기, 계획부터 회고까지 한 주기
+- [백로그(Backlog)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/백로그(Backlog)/README.md) : 앞으로 할 일을 우선순위대로 늘어놓은 목록, 제품 백로그와 스프린트 백로그
+- [칸반(Kanban)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/칸반(Kanban)/README.md) : 할 일을 카드로 만들어 단계별 칸에서 옮기며 흐름을 보는 방식, 진행 중 작업 제한
+- [데일리 스크럼(Daily Scrum)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/데일리%20스크럼(Daily%20Scrum)/README.md) : 매일 15분 안에 진행 상황과 막힌 점을 맞추는 짧은 회의, 스탠드업
+- [회고(Retrospective)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/회고(Retrospective)/README.md) : 일한 방식을 돌아보고 다음에 바꿀 점을 정하는 회의, 리뷰와 포스트모템과의 차이
+- [CI-CD(Continuous Integration and Continuous Delivery)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/CI-CD(Continuous%20Integration%20and%20Continuous%20Delivery)/README.md) : 자주 합치고 자동으로 빌드, 테스트, 배포하는 흐름 CI/CD, 지속적 전달과 지속적 배포
+- [코드 프리즈(Code Freeze)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/코드%20프리즈(Code%20Freeze)/README.md) : 출시 전 꼭 필요한 버그 수정 말고는 코드 변경을 받지 않는 단계, 기능 동결과의 차이
+- [핫픽스(Hotfix)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/핫픽스(Hotfix)/README.md) : 운영 중 급한 문제를 정기 배포를 기다리지 않고 바로 고쳐 내보내는 긴급 수정
+- [롤백(Rollback)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/롤백(Rollback)/README.md) : 문제가 난 새 버전 대신 이전 정상 버전으로 되돌리는 일, 롤 포워드와 DB 변경 주의점
+- [카나리 배포(Canary Deployment)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/카나리%20배포(Canary%20Deployment)/README.md) : 새 버전을 일부 사용자에게 먼저 내보내고 비율을 늘려 가는 배포, 롤링과 블루-그린과의 비교
+- [스테이징(Staging)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/스테이징(Staging)/README.md) : 운영과 똑같이 꾸며 운영 직전 마지막 확인을 하는 환경, 개발, QA, 운영 환경과의 차이
+- [DoD(Definition of Done)](../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/02_개발%20프로세스%20용어(Development%20Process%20Terms)/DoD(Definition%20of%20Done)/README.md) : 일이 끝났다고 말하려면 채워야 할 팀 공통 기준, 인수 조건과 DoR과의 차이
 
 <br/>
 
