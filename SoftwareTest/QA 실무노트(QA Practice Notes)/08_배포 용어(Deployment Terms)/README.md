@@ -34,4 +34,4 @@
 
 <br/>
 
-[목차](../README.md) | [이전 장: 좋은 버그 리포트 체크 12가지](../07_좋은%20버그%20리포트%20체크%2012가지(Bug%20Report%20Checklist)/README.md)
+[목차](../README.md) | [이전 장: 좋은 버그 리포트 체크 12가지](../07_좋은%20버그%20리포트%20체크%2012가지(Bug%20Report%20Checklist)/README.md) | [다음 장: 인프라 용어](../09_인프라%20용어(Infrastructure%20Terms)/README.md)
