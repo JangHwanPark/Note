@@ -27,7 +27,7 @@
 | 캐시 위치 | 무엇을 저장하나 | 옛 데이터가 보일 때 해 볼 것 |
 |---|---|---|
 | 브라우저 캐시 | 이미지, 스크립트 같은 파일 | 강력 새로고침, 시크릿 창으로 다시 본다 |
-| [CDN](../../04_네트워크%20용어(Network%20Terms)/CDN(Content%20Delivery%20Network)/README.md) 캐시 | 사용자에게 보낼 파일 | 개발자에게 CDN 캐시를 지웠는지(퍼지) 확인한다 |
+| [CDN](../../04_네트워크%20용어(Network%20Terms)/CDN(Content%20Delivery%20Network)/README.md) 캐시 | 사용자에게 보낼 파일 | 퍼지 여부를 확인한다([CDN](../../04_네트워크%20용어(Network%20Terms)/CDN(Content%20Delivery%20Network)/README.md)) |
 | 서버 캐시 | 자주 쓰는 데이터, 조회 결과 | 캐시가 만료되는 시간을 묻고, 그 뒤에 다시 본다 |
 
 <br/>
