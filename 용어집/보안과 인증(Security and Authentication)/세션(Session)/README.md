@@ -32,6 +32,7 @@ session은 세션으로 읽는다. 강세는 ses(세)에 둔다(사전 원문 �
 <br/>
 
 ## 이 용어가 나오는 노트
+- [쿠키와 세션](../../../SoftwareTest/QA%20실무노트(QA%20Practice%20Notes)/04_네트워크%20용어(Network%20Terms)/쿠키와%20세션(Cookie%20and%20Session)/README.md)은 QA가 로그인 유지, 로그아웃, 세션 만료에서 확인할 것을 다룬다
 - [로그인 인증 테스트](../../../SoftwareTest/로그인%20인증%20테스트(Login%20and%20Authentication%20Testing)/README.md)의 세션·토큰 절은 만료 시 재로그인과 로그아웃 뒤 접근 차단을 확인 포인트로 다룬다
 - [클라이언트-서버 구조 프론트엔드 관점](../../../CS_Basic/클라이언트-서버%20구조%20프론트엔드%20관점(Frontend)/README.md)의 서버는 나를 어떻게 알아볼까 절은 옷 보관소 번호표 비유로 세션 방식과 토큰 방식을 비교한다
 - [쿠키](../../../CS_Basic/WEB/쿠키(Cookie)/README.md)는 세션 ID를 담는 쿠키의 속성과 세션 하이재킹, 세션 쿠키를 다룬다
