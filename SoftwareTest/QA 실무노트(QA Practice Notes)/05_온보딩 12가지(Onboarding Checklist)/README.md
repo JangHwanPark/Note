@@ -135,4 +135,4 @@ TC를 읽으면서 [좋은 TC 점검 12가지](../03_좋은%20TC%20점검%2012�
 
 <br/>
 
-[목차](../README.md) | [이전 장: 네트워크 용어](../04_네트워크%20용어(Network%20Terms)/README.md)
+[목차](../README.md) | [이전 장: 네트워크 용어](../04_네트워크%20용어(Network%20Terms)/README.md) | [다음 장: 성능 테스트 용어](../06_성능%20테스트%20용어(Performance%20Testing%20Terms)/README.md)
