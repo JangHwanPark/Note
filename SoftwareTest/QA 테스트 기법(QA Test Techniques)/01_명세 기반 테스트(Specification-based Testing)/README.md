@@ -151,4 +151,4 @@ VIP 회원이면 금액과 상관없이 기본 배송비가 0원이다. 그래�
 - [좋은 TC 점검 12가지](../../QA%20실무노트(QA%20Practice%20Notes)/03_좋은%20TC%20점검%2012가지(Good%20Test%20Case%20Checklist)/README.md)는 이렇게 뽑은 TC를 쓰고 나서 점검할 기준을 다룬다
 - [좋은 버그 리포트 체크 12가지](../../QA%20실무노트(QA%20Practice%20Notes)/07_좋은%20버그%20리포트%20체크%2012가지(Bug%20Report%20Checklist)/README.md)는 기대 결과에 기획서 근거를 적는 법을 다룬다
 
-[목차](../README.md)
+[목차](../README.md) | [다음 장: 탐색적 테스트](../02_탐색적%20테스트(Exploratory%20Testing)/README.md)
