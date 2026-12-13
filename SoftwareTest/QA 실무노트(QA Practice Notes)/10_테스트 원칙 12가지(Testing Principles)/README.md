@@ -112,4 +112,4 @@ reproduce의 사전적 의미는 다시 만들어 내는 것이다. 결함을 �
 - [QA 이론 2장 테스트 7원칙](../../QA%20이론(QA%20Theory)/02_테스트%207원칙(ISTQB%20Principles)/README.md)은 1~7번 원칙의 ISTQB 정의와 자주 묶여 나오는 조합, 면접 답변을 다룬다
 - [7장 좋은 버그 리포트 체크 12가지](../07_좋은%20버그%20리포트%20체크%2012가지(Bug%20Report%20Checklist)/README.md)는 8번과 11번 원칙을 버그 리포트 항목으로 풀어 쓴 것이다
 
-[목차](../README.md) | [이전 장: 인프라 용어](../09_인프라%20용어(Infrastructure%20Terms)/README.md)
+[목차](../README.md) | [이전 장: 인프라 용어](../09_인프라%20용어(Infrastructure%20Terms)/README.md) | [다음 장: 테스트 환경 12가지](../11_테스트%20환경%2012가지(Test%20Environments)/README.md)
