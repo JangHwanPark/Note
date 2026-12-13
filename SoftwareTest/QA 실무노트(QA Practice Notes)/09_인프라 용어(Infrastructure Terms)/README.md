@@ -34,4 +34,4 @@
 
 <br/>
 
-[목차](../README.md) | [이전 장: 배포 용어](../08_배포%20용어(Deployment%20Terms)/README.md)
+[목차](../README.md) | [이전 장: 배포 용어](../08_배포%20용어(Deployment%20Terms)/README.md) | [다음 장: 테스트 원칙 12가지](../10_테스트%20원칙%2012가지(Testing%20Principles)/README.md)
